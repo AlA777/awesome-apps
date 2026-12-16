@@ -23,11 +23,11 @@
     "name": "NousResearch/hermes-nvidia",
     "url": "https://github.com/NousResearch/hermes-nvidia",
     "description": "Hermes plugin: NVIDIA App and NVIDIA Broadcast MCP servers and skills (Windows). Portable Agent Plugin; gating under extensions[\"com.nousresearch.hermes\"].",
-    "stars": 30,
+    "stars": 29,
     "language": "Python",
     "category": "System Tools",
     "topics": [],
-    "updated_at": "2026-12-14T06:44:23Z"
+    "updated_at": "2026-12-16T03:26:34Z"
   },
   {
     "name": "ReVanced/revanced-library",
@@ -68,7 +68,7 @@
     "name": "PiotrMachowski/lovelace-xiaomi-vacuum-map-card",
     "url": "https://github.com/PiotrMachowski/lovelace-xiaomi-vacuum-map-card",
     "description": "This card provides a user-friendly way to fully control map-based vacuums in Home Assistant. Supported brands include Xiaomi (Roborock/Viomi/Dreame/Roidmi/Valetudo/Valetudo RE), Neato, Wyze, Roomba, Ecovacs (and probably more).",
-    "stars": 1968,
+    "stars": 1969,
     "language": "TypeScript",
     "category": "Development / Coding",
     "topics": [
@@ -90,13 +90,13 @@
       "xiaomi",
       "xiaomi-vacuum"
     ],
-    "updated_at": "2026-12-15T23:09:31Z"
+    "updated_at": "2026-12-16T05:44:52Z"
   },
   {
     "name": "ReadYouApp/ReadYou",
     "url": "https://github.com/ReadYouApp/ReadYou",
     "description": "An Android RSS reader presented in Material You style.",
-    "stars": 7790,
+    "stars": 7794,
     "language": "Kotlin",
     "category": "Termux / Android Linux",
     "topics": [
@@ -110,13 +110,13 @@
       "material-you",
       "rss-reader"
     ],
-    "updated_at": "2026-12-15T18:50:15Z"
+    "updated_at": "2026-12-16T13:51:45Z"
   },
   {
     "name": "privacyguides/verified-apps-android",
     "url": "https://github.com/privacyguides/verified-apps-android",
     "description": "An Android app to more easily contribute to our Verified Apps database",
-    "stars": 237,
+    "stars": 239,
     "language": "Kotlin",
     "category": "Termux / Android Linux",
     "topics": [
@@ -124,13 +124,13 @@
       "apk",
       "mobile"
     ],
-    "updated_at": "2026-12-15T06:01:05Z"
+    "updated_at": "2026-12-16T16:20:32Z"
   },
   {
     "name": "andreknieriem/open-headunit",
     "url": "https://github.com/andreknieriem/open-headunit",
     "description": "Headunit App for displaying Android Auto and Apple CarPlay",
-    "stars": 3796,
+    "stars": 3800,
     "language": "Kotlin",
     "category": "Termux / Android Linux",
     "topics": [
@@ -138,13 +138,13 @@
       "androidauto",
       "headunit"
     ],
-    "updated_at": "2026-12-15T21:11:58Z"
+    "updated_at": "2026-12-16T16:19:17Z"
   },
   {
     "name": "storytold/effectcraft",
     "url": "https://github.com/storytold/effectcraft",
     "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
-    "stars": 9886,
+    "stars": 9899,
     "language": "Rust",
     "category": "Development / Coding",
     "topics": [
@@ -154,7 +154,7 @@
       "motion-graphics",
       "rust"
     ],
-    "updated_at": "2026-12-16T00:24:42Z"
+    "updated_at": "2026-12-16T16:16:02Z"
   },
   {
     "name": "AlA777/jailbreak",
@@ -170,27 +170,27 @@
     "name": "togg53192-cmd/jailbreaks",
     "url": "https://github.com/togg53192-cmd/jailbreaks",
     "description": "LIST OF ALL MY JAILBREAKS",
-    "stars": 28252,
+    "stars": 28366,
     "language": "Unknown",
     "category": "Other Interesting Tools",
     "topics": [],
-    "updated_at": "2026-12-16T01:37:00Z"
+    "updated_at": "2026-12-16T16:22:59Z"
   },
   {
     "name": "togg53192-cmd/X-control-panel-extension-for-chrome-",
     "url": "https://github.com/togg53192-cmd/X-control-panel-extension-for-chrome-",
     "description": "It's a content control layer for X/Twitter. The main things it does: hide promoted posts, suggested follows, topics, Grok-related UI, and Premium upsells. custom feed, dislike button,  It also lets you apply custom CSS and run custom JavaScript on the page, so technically minded users can do almost anything beyond what the built-in toggles offer.",
-    "stars": 18,
+    "stars": 19,
     "language": "JavaScript",
     "category": "Development / Coding",
     "topics": [],
-    "updated_at": "2026-12-15T17:02:32Z"
+    "updated_at": "2026-12-16T11:59:15Z"
   },
   {
     "name": "morluto/rea",
     "url": "https://github.com/morluto/rea",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-    "stars": 500637,
+    "stars": 501537,
     "language": "TypeScript",
     "category": "Security / Hacking",
     "topics": [
@@ -215,7 +215,7 @@
       "touhou",
       "typescript"
     ],
-    "updated_at": "2026-12-16T01:43:06Z"
+    "updated_at": "2026-12-16T16:28:33Z"
   },
   {
     "name": "civitai/civitai-comfy-nodes",
@@ -231,27 +231,27 @@
     "name": "windows-GPU-UNLOCK/Windows-GPU-UNLOCK",
     "url": "https://github.com/windows-GPU-UNLOCK/Windows-GPU-UNLOCK",
     "description": "Windows GPU UNLOCK: RTX3090 UEFI port, Korean no-reset Windows boot guide, verified source and benchmark evidence",
-    "stars": 2671,
+    "stars": 2677,
     "language": "C",
     "category": "System Tools",
     "topics": [],
-    "updated_at": "2026-12-16T00:38:24Z"
+    "updated_at": "2026-12-16T14:22:54Z"
   },
   {
     "name": "Zagitta/gpu-unlock",
     "url": "https://github.com/Zagitta/gpu-unlock",
     "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
-    "stars": 24056,
+    "stars": 24111,
     "language": "C",
     "category": "Other Interesting Tools",
     "topics": [],
-    "updated_at": "2026-12-16T01:42:30Z"
+    "updated_at": "2026-12-16T16:24:56Z"
   },
   {
     "name": "slavakurilyak/awesome-ai-agents",
     "url": "https://github.com/slavakurilyak/awesome-ai-agents",
     "description": "Awesome list of 300+ agentic AI resources",
-    "stars": 3102,
+    "stars": 3103,
     "language": "Go",
     "category": "Development / Coding",
     "topics": [
@@ -259,13 +259,13 @@
       "agentic",
       "agents"
     ],
-    "updated_at": "2026-12-14T23:13:32Z"
+    "updated_at": "2026-12-16T04:01:32Z"
   },
   {
     "name": "Gathin23/cleanyourtv",
     "url": "https://github.com/Gathin23/cleanyourtv",
     "description": "Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.",
-    "stars": 65007,
+    "stars": 65107,
     "language": "Python",
     "category": "Termux / Android Linux",
     "topics": [
@@ -287,13 +287,13 @@
       "vibe-coding",
       "xiaomi"
     ],
-    "updated_at": "2026-12-16T01:06:42Z"
+    "updated_at": "2026-12-16T16:24:47Z"
   },
   {
     "name": "jub0t/Concat",
     "url": "https://github.com/jub0t/Concat",
     "description": "The open-source CapCut alternative (with MCP).",
-    "stars": 27555,
+    "stars": 27764,
     "language": "Rust",
     "category": "Media / Audio / Video",
     "topics": [
@@ -313,7 +313,7 @@
       "youtube-automation",
       "youtube-shorts"
     ],
-    "updated_at": "2026-12-16T01:27:23Z"
+    "updated_at": "2026-12-16T16:25:42Z"
   },
   {
     "name": "Hax4us/Aura-AI",
@@ -329,11 +329,11 @@
     "name": "Hax4us/TermuxBlack",
     "url": "https://github.com/Hax4us/TermuxBlack",
     "description": "Termux repository for hacking tools and packages",
-    "stars": 2489,
+    "stars": 2490,
     "language": "Shell",
     "category": "Security / Hacking",
     "topics": [],
-    "updated_at": "2026-12-15T23:02:35Z"
+    "updated_at": "2026-12-16T02:25:30Z"
   },
   {
     "name": "hacs/get",
@@ -349,21 +349,21 @@
     "name": "JustVugg/colibri",
     "url": "https://github.com/JustVugg/colibri",
     "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-    "stars": 56629,
+    "stars": 56764,
     "language": "C",
     "category": "System Tools",
     "topics": [],
-    "updated_at": "2026-12-16T01:25:13Z"
+    "updated_at": "2026-12-16T16:25:51Z"
   },
   {
     "name": "brave/brave-search-mcp-server",
     "url": "https://github.com/brave/brave-search-mcp-server",
     "description": "No description",
-    "stars": 1636,
+    "stars": 1638,
     "language": "TypeScript",
     "category": "Development / Coding",
     "topics": [],
-    "updated_at": "2026-12-15T11:21:46Z"
+    "updated_at": "2026-12-16T15:33:27Z"
   },
   {
     "name": "comfyanonymous/ComfyUI_bitsandbytes_NF4",
@@ -389,7 +389,7 @@
     "name": "andresriancho/w3af",
     "url": "https://github.com/andresriancho/w3af",
     "description": "w3af: web application attack and audit framework, the open source web vulnerability scanner.",
-    "stars": 4911,
+    "stars": 4913,
     "language": "Python",
     "category": "Security / Hacking",
     "topics": [
@@ -399,7 +399,7 @@
       "security",
       "sql-injection"
     ],
-    "updated_at": "2026-12-15T08:11:49Z"
+    "updated_at": "2026-12-16T14:23:44Z"
   },
   {
     "name": "AlA777/awesome-apps",
@@ -439,7 +439,7 @@
     "name": "microsoft/terminal",
     "url": "https://github.com/microsoft/terminal",
     "description": "The new Windows Terminal and the original Windows console host, all in the same place!",
-    "stars": 105668,
+    "stars": 105671,
     "language": "C++",
     "category": "System Tools",
     "topics": [
@@ -455,13 +455,13 @@
       "windows-terminal",
       "wsl"
     ],
-    "updated_at": "2026-12-16T01:24:48Z"
+    "updated_at": "2026-12-16T10:29:36Z"
   },
   {
     "name": "microsoft/PowerToys",
     "url": "https://github.com/microsoft/PowerToys",
     "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
-    "stars": 142349,
+    "stars": 142412,
     "language": "C",
     "category": "System Tools",
     "topics": [
@@ -478,7 +478,7 @@
       "windows-10",
       "windows-11"
     ],
-    "updated_at": "2026-12-16T01:38:20Z"
+    "updated_at": "2026-12-16T16:12:32Z"
   },
   {
     "name": "Upinel/free-for-dev",
@@ -504,23 +504,23 @@
     "name": "ggml-org/llama.cpp",
     "url": "https://github.com/ggml-org/llama.cpp",
     "description": "LLM inference in C/C++",
-    "stars": 139317,
+    "stars": 139410,
     "language": "C++",
     "category": "Other Interesting Tools",
     "topics": [
       "ggml"
     ],
-    "updated_at": "2026-12-16T01:27:22Z"
+    "updated_at": "2026-12-16T16:15:27Z"
   },
   {
     "name": "likelikeslike/ViPERFX_RE",
     "url": "https://github.com/likelikeslike/ViPERFX_RE",
     "description": "Reverse Engineering of ViPER4Android FX",
-    "stars": 459,
+    "stars": 460,
     "language": "C",
     "category": "Termux / Android Linux",
     "topics": [],
-    "updated_at": "2026-12-15T20:52:02Z"
+    "updated_at": "2026-12-16T07:47:55Z"
   },
   {
     "name": "barry-ran/faceswap",
@@ -546,14 +546,14 @@
     "name": "barry-ran/QtScrcpy",
     "url": "https://github.com/barry-ran/QtScrcpy",
     "description": "Android real-time display control software",
-    "stars": 33310,
+    "stars": 33317,
     "language": "C++",
     "category": "Termux / Android Linux",
     "topics": [
       "android",
       "qt"
     ],
-    "updated_at": "2026-12-16T00:52:51Z"
+    "updated_at": "2026-12-16T14:28:40Z"
   },
   {
     "name": "corsicanu/goodlock_dump",
@@ -569,7 +569,7 @@
     "name": "T8RIN/ImageToolbox",
     "url": "https://github.com/T8RIN/ImageToolbox",
     "description": "🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of image processing options",
-    "stars": 16087,
+    "stars": 16096,
     "language": "Kotlin",
     "category": "Termux / Android Linux",
     "topics": [
@@ -594,13 +594,13 @@
       "qrcode-scanner",
       "upscaling"
     ],
-    "updated_at": "2026-12-15T23:24:35Z"
+    "updated_at": "2026-12-16T16:03:48Z"
   },
   {
     "name": "sgoudelis/ground-station",
     "url": "https://github.com/sgoudelis/ground-station",
     "description": "Browser-based ground station suite for celestial body, mission and satellite tracking, SDR reception, hardware control, and telemetry decoding",
-    "stars": 4926,
+    "stars": 4927,
     "language": "JavaScript",
     "category": "System Tools",
     "topics": [
@@ -624,7 +624,7 @@
       "waterfall",
       "weather"
     ],
-    "updated_at": "2026-12-15T09:00:36Z"
+    "updated_at": "2026-12-16T08:45:58Z"
   },
   {
     "name": "tysonsawchuk/promptforge-online",
@@ -640,17 +640,17 @@
     "name": "artokun/ComfyUI-Photoreal-Prompt-Builder-NSFW",
     "url": "https://github.com/artokun/ComfyUI-Photoreal-Prompt-Builder-NSFW",
     "description": "NSFW expansion module for ComfyUI Photoreal Prompt Builder",
-    "stars": 78,
+    "stars": 79,
     "language": "Python",
     "category": "Media / Audio / Video",
     "topics": [],
-    "updated_at": "2026-12-15T19:55:54Z"
+    "updated_at": "2026-12-16T03:37:02Z"
   },
   {
     "name": "x1xhlol/system-prompts-and-models-of-ai-tools",
     "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
     "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
-    "stars": 145184,
+    "stars": 145190,
     "language": "Unknown",
     "category": "System Tools",
     "topics": [
@@ -675,13 +675,13 @@
       "windsurf",
       "windsurf-ai"
     ],
-    "updated_at": "2026-12-16T01:42:59Z"
+    "updated_at": "2026-12-16T16:21:38Z"
   },
   {
     "name": "Comfy-Org/ComfyUI",
     "url": "https://github.com/Comfy-Org/ComfyUI",
     "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-    "stars": 151487,
+    "stars": 151587,
     "language": "Python",
     "category": "Development / Coding",
     "topics": [
@@ -692,13 +692,13 @@
       "pytorch",
       "stable-diffusion"
     ],
-    "updated_at": "2026-12-16T01:27:21Z"
+    "updated_at": "2026-12-16T16:26:58Z"
   },
   {
     "name": "microsoft/generative-ai-for-beginners",
     "url": "https://github.com/microsoft/generative-ai-for-beginners",
     "description": "21 Lessons, Get Started Building with Generative AI ",
-    "stars": 125473,
+    "stars": 125521,
     "language": "Jupyter Notebook",
     "category": "Other Interesting Tools",
     "topics": [
@@ -717,13 +717,13 @@
       "semantic-search",
       "transformers"
     ],
-    "updated_at": "2026-12-16T01:39:08Z"
+    "updated_at": "2026-12-16T16:23:21Z"
   },
   {
     "name": "supabase/supabase",
     "url": "https://github.com/supabase/supabase",
     "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
-    "stars": 116013,
+    "stars": 116033,
     "language": "TypeScript",
     "category": "Development / Coding",
     "topics": [
@@ -747,13 +747,13 @@
       "vectors",
       "websockets"
     ],
-    "updated_at": "2026-12-16T01:33:04Z"
+    "updated_at": "2026-12-16T15:18:54Z"
   },
   {
     "name": "google-gemini/gemini-cli",
     "url": "https://github.com/google-gemini/gemini-cli",
     "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
-    "stars": 110006,
+    "stars": 110034,
     "language": "TypeScript",
     "category": "Development / Coding",
     "topics": [
@@ -765,7 +765,7 @@
       "mcp-client",
       "mcp-server"
     ],
-    "updated_at": "2026-12-16T01:30:24Z"
+    "updated_at": "2026-12-16T15:32:29Z"
   },
   {
     "name": "AUTOMATIC1111/stable-diffusion-webui-feature-showcase",
@@ -781,7 +781,7 @@
     "name": "AUTOMATIC1111/stable-diffusion-webui",
     "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
     "description": "Stable Diffusion web UI",
-    "stars": 165435,
+    "stars": 165428,
     "language": "Python",
     "category": "Media / Audio / Video",
     "topics": [
@@ -802,13 +802,13 @@
       "upscaling",
       "web"
     ],
-    "updated_at": "2026-12-16T00:40:54Z"
+    "updated_at": "2026-12-16T16:10:27Z"
   },
   {
     "name": "f/prompts.chat",
     "url": "https://github.com/f/prompts.chat",
     "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-    "stars": 180103,
+    "stars": 180146,
     "language": "MDX",
     "category": "Development / Coding",
     "topics": [
@@ -831,7 +831,7 @@
       "prompts-chat",
       "typescript"
     ],
-    "updated_at": "2026-12-16T01:36:27Z"
+    "updated_at": "2026-12-16T16:05:10Z"
   },
   {
     "name": "ReVanced/revanced-api",
@@ -883,7 +883,7 @@
     "name": "leaningtech/webvm",
     "url": "https://github.com/leaningtech/webvm",
     "description": "Virtual Machine for the Web",
-    "stars": 17547,
+    "stars": 17549,
     "language": "JavaScript",
     "category": "Development / Coding",
     "topics": [
@@ -899,7 +899,7 @@
       "webvm",
       "xterm-js"
     ],
-    "updated_at": "2026-12-16T00:04:32Z"
+    "updated_at": "2026-12-16T14:51:43Z"
   },
   {
     "name": "deepjyoti30/ytmdl",
@@ -936,7 +936,7 @@
     "name": "nextcloud/server",
     "url": "https://github.com/nextcloud/server",
     "description": "☁️ Nextcloud server, a safe home for all your data",
-    "stars": 37865,
+    "stars": 37873,
     "language": "PHP",
     "category": "Development / Coding",
     "topics": [
@@ -961,13 +961,13 @@
       "usability",
       "ux"
     ],
-    "updated_at": "2026-12-16T00:39:56Z"
+    "updated_at": "2026-12-16T11:58:27Z"
   },
   {
     "name": "portainer/portainer",
     "url": "https://github.com/portainer/portainer",
     "description": "Making Docker and Kubernetes management easy.",
-    "stars": 38996,
+    "stars": 39003,
     "language": "TypeScript",
     "category": "Media / Audio / Video",
     "topics": [
@@ -985,25 +985,25 @@
       "portainer",
       "ui"
     ],
-    "updated_at": "2026-12-16T00:42:39Z"
+    "updated_at": "2026-12-16T16:19:34Z"
   },
   {
     "name": "rapid7/metasploit-framework",
     "url": "https://github.com/rapid7/metasploit-framework",
     "description": "Metasploit Framework",
-    "stars": 39834,
+    "stars": 39836,
     "language": "Ruby",
     "category": "Development / Coding",
     "topics": [
       "hacktoberfest"
     ],
-    "updated_at": "2026-12-15T19:16:57Z"
+    "updated_at": "2026-12-16T16:13:13Z"
   },
   {
     "name": "fastlane/fastlane",
     "url": "https://github.com/fastlane/fastlane",
     "description": "🚀 The easiest way to automate building and releasing your iOS and Android apps",
-    "stars": 42657,
+    "stars": 42659,
     "language": "Ruby",
     "category": "Termux / Android Linux",
     "topics": [
@@ -1018,13 +1018,13 @@
       "ruby",
       "screenshots"
     ],
-    "updated_at": "2026-12-15T15:09:52Z"
+    "updated_at": "2026-12-16T14:26:39Z"
   },
   {
     "name": "curl/curl",
     "url": "https://github.com/curl/curl",
     "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features",
-    "stars": 43832,
+    "stars": 43836,
     "language": "C",
     "category": "Network / ONVIF / IP Cameras",
     "topics": [
@@ -1048,13 +1048,13 @@
       "user-agent",
       "websocket"
     ],
-    "updated_at": "2026-12-15T23:37:30Z"
+    "updated_at": "2026-12-16T15:21:43Z"
   },
   {
     "name": "termux/termux-app",
     "url": "https://github.com/termux/termux-app",
     "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
-    "stars": 67131,
+    "stars": 67194,
     "language": "Java",
     "category": "Termux / Android Linux",
     "topics": [
@@ -1064,13 +1064,13 @@
       "terminal",
       "termux"
     ],
-    "updated_at": "2026-12-16T01:43:04Z"
+    "updated_at": "2026-12-16T16:26:55Z"
   },
   {
     "name": "scrapy/scrapy",
     "url": "https://github.com/scrapy/scrapy",
     "description": "Scrapy, a fast high-level web crawling & scraping framework for Python.",
-    "stars": 65902,
+    "stars": 65908,
     "language": "Python",
     "category": "Development / Coding",
     "topics": [
@@ -1083,13 +1083,13 @@
       "web-scraping",
       "web-scraping-python"
     ],
-    "updated_at": "2026-12-15T20:27:50Z"
+    "updated_at": "2026-12-16T13:45:52Z"
   },
   {
     "name": "grafana/grafana",
     "url": "https://github.com/grafana/grafana",
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-    "stars": 78561,
+    "stars": 78568,
     "language": "Go",
     "category": "Development / Coding",
     "topics": [
@@ -1109,13 +1109,13 @@
       "postgres",
       "prometheus"
     ],
-    "updated_at": "2026-12-15T23:37:21Z"
+    "updated_at": "2026-12-16T14:37:00Z"
   },
   {
     "name": "sherlock-project/sherlock",
     "url": "https://github.com/sherlock-project/sherlock",
     "description": "Hunt down social media accounts by username across social networks",
-    "stars": 123058,
+    "stars": 123130,
     "language": "Python",
     "category": "Security / Hacking",
     "topics": [
@@ -1136,7 +1136,7 @@
       "sherlock",
       "tools"
     ],
-    "updated_at": "2026-12-16T01:26:06Z"
+    "updated_at": "2026-12-16T16:24:11Z"
   },
   {
     "name": "ReVanced/revanced-cli",
@@ -1185,20 +1185,20 @@
     "name": "enaqx/awesome-pentest",
     "url": "https://github.com/enaqx/awesome-pentest",
     "description": "A collection of awesome penetration testing resources and tools",
-    "stars": 27997,
+    "stars": 28007,
     "language": "Unknown",
     "category": "Security / Hacking",
     "topics": [
       "awesome",
       "awesome-list"
     ],
-    "updated_at": "2026-12-15T23:08:50Z"
+    "updated_at": "2026-12-16T16:03:09Z"
   },
   {
     "name": "OpenMontageInc/OpenMontage",
     "url": "https://github.com/OpenMontageInc/OpenMontage",
     "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
-    "stars": 88659,
+    "stars": 88972,
     "language": "Python",
     "category": "Media / Audio / Video",
     "topics": [
@@ -1222,7 +1222,7 @@
       "video-generation",
       "video-production"
     ],
-    "updated_at": "2026-12-16T01:43:49Z"
+    "updated_at": "2026-12-16T16:24:37Z"
   },
   {
     "name": "proxer05/xiaomi_daisy-linux",
@@ -1248,7 +1248,7 @@
     "name": "github/awesome-copilot",
     "url": "https://github.com/github/awesome-copilot",
     "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-    "stars": 42162,
+    "stars": 42175,
     "language": "JavaScript",
     "category": "Development / Coding",
     "topics": [
@@ -1261,7 +1261,7 @@
       "hacktoberfest",
       "prompt-engineering"
     ],
-    "updated_at": "2026-12-16T00:38:35Z"
+    "updated_at": "2026-12-16T15:38:44Z"
   },
   {
     "name": "rgthree/ComfyUI-Inspire-Pack",
@@ -1277,7 +1277,7 @@
     "name": "farag2/Sophia-Script-for-Windows",
     "url": "https://github.com/farag2/Sophia-Script-for-Windows",
     "description": ":zap: The most advanced PowerShell module on GitHub for fine-tuning Windows 11 & Windows 10",
-    "stars": 10041,
+    "stars": 10044,
     "language": "PowerShell",
     "category": "Termux / Android Linux",
     "topics": [
@@ -1300,7 +1300,7 @@
       "windows-11",
       "windows-debloat"
     ],
-    "updated_at": "2026-12-16T00:23:37Z"
+    "updated_at": "2026-12-16T08:15:53Z"
   },
   {
     "name": "Brainicism/bgutil-ytdlp-pot-provider",
@@ -1371,7 +1371,7 @@
     "name": "Acly/comfyui-inpaint-nodes",
     "url": "https://github.com/Acly/comfyui-inpaint-nodes",
     "description": "Nodes for better inpainting with ComfyUI: Fooocus inpaint model for SDXL, LaMa, MAT, and various other tools for pre-filling inpaint & outpaint areas.",
-    "stars": 1259,
+    "stars": 1258,
     "language": "Python",
     "category": "Development / Coding",
     "topics": [
@@ -1380,7 +1380,7 @@
       "inpainting",
       "stable-diffusion"
     ],
-    "updated_at": "2026-12-15T06:19:10Z"
+    "updated_at": "2026-12-16T03:25:39Z"
   },
   {
     "name": "nordicsemi/nRF-Logger-API",
@@ -1406,7 +1406,7 @@
     "name": "OpenIPC/firmware",
     "url": "https://github.com/OpenIPC/firmware",
     "description": "Alternative IP Camera firmware from an open community",
-    "stars": 2408,
+    "stars": 2410,
     "language": "C",
     "category": "Network / ONVIF / IP Cameras",
     "topics": [
@@ -1431,7 +1431,7 @@
       "xm",
       "zftlab"
     ],
-    "updated_at": "2026-12-15T15:27:59Z"
+    "updated_at": "2026-12-16T15:41:34Z"
   },
   {
     "name": "vzakharchenko/rtsp-samsung-tv",
@@ -1512,7 +1512,7 @@
     "name": "0PandaDEV/awesome-windows",
     "url": "https://github.com/0PandaDEV/awesome-windows",
     "description": "An awesome & curated list of tools and apps for Windows 10/11.",
-    "stars": 3286,
+    "stars": 3289,
     "language": "Unknown",
     "category": "System Tools",
     "topics": [
@@ -1521,13 +1521,13 @@
       "microsoft",
       "windows"
     ],
-    "updated_at": "2026-12-16T00:22:14Z"
+    "updated_at": "2026-12-16T10:08:33Z"
   },
   {
     "name": "awesome-selfhosted/awesome-selfhosted",
     "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
     "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
-    "stars": 346599,
+    "stars": 346781,
     "language": "Unknown",
     "category": "Other Interesting Tools",
     "topics": [
@@ -1540,7 +1540,7 @@
       "self-hosted",
       "selfhosted"
     ],
-    "updated_at": "2026-12-16T01:43:34Z"
+    "updated_at": "2026-12-16T16:25:02Z"
   },
   {
     "name": "jmk-foofus/medusa",
@@ -1566,24 +1566,24 @@
     "name": "Acly/comfyui-tooling-nodes",
     "url": "https://github.com/Acly/comfyui-tooling-nodes",
     "description": "Nodes for using ComfyUI as a backend for external tools. Send and receive images directly without filesystem upload/download.",
-    "stars": 685,
+    "stars": 684,
     "language": "Python",
     "category": "Media / Audio / Video",
     "topics": [
       "comfyui",
       "stable-diffusion"
     ],
-    "updated_at": "2026-12-14T10:09:22Z"
+    "updated_at": "2026-12-16T03:25:37Z"
   },
   {
     "name": "Acly/krita-vision-tools",
     "url": "https://github.com/Acly/krita-vision-tools",
     "description": "Krita plugin which adds selection tools to mask objects with a single click, or by drawing a bounding box.",
-    "stars": 1017,
+    "stars": 1015,
     "language": "C++",
     "category": "Development / Coding",
     "topics": [],
-    "updated_at": "2026-12-13T13:34:33Z"
+    "updated_at": "2026-12-16T03:25:37Z"
   },
   {
     "name": "PatrickSt1991/tessel-tizen-tv",
@@ -1668,7 +1668,7 @@
     "name": "yt-dlp/yt-dlp",
     "url": "https://github.com/yt-dlp/yt-dlp",
     "description": "A feature-rich command-line audio/video downloader",
-    "stars": 215832,
+    "stars": 216002,
     "language": "Python",
     "category": "Media / Audio / Video",
     "topics": [
@@ -1680,7 +1680,7 @@
       "youtube-downloader",
       "yt-dlp"
     ],
-    "updated_at": "2026-12-16T01:41:00Z"
+    "updated_at": "2026-12-16T16:25:37Z"
   },
   {
     "name": "testanull/MS-SharePoint-July-Patch-RCE-PoC",
@@ -1763,7 +1763,7 @@
     "name": "openrecall/openrecall",
     "url": "https://github.com/openrecall/openrecall",
     "description": "OpenRecall is a fully open-source, privacy-first alternative to proprietary solutions like Microsoft's Windows Recall. With OpenRecall, you can easily access your digital history, enhancing your memory and productivity without compromising your privacy.",
-    "stars": 2988,
+    "stars": 2989,
     "language": "Python",
     "category": "System Tools",
     "topics": [
@@ -1781,13 +1781,13 @@
       "semantic",
       "windows"
     ],
-    "updated_at": "2026-12-15T23:28:30Z"
+    "updated_at": "2026-12-16T12:28:05Z"
   },
   {
     "name": "Y2Z/monolith",
     "url": "https://github.com/Y2Z/monolith",
     "description": "⬛️ GUI/CLI tool and library for saving complete web pages as a single HTML file",
-    "stars": 15670,
+    "stars": 15671,
     "language": "Rust",
     "category": "Development / Coding",
     "topics": [
@@ -1800,13 +1800,13 @@
       "save-the-internet",
       "tab-rehab"
     ],
-    "updated_at": "2026-12-16T00:47:15Z"
+    "updated_at": "2026-12-16T12:23:51Z"
   },
   {
     "name": "docker/awesome-compose",
     "url": "https://github.com/docker/awesome-compose",
     "description": "Awesome Docker Compose samples",
-    "stars": 46844,
+    "stars": 46850,
     "language": "HTML",
     "category": "Other Interesting Tools",
     "topics": [
@@ -1814,7 +1814,7 @@
       "awesome-list",
       "docker-compose"
     ],
-    "updated_at": "2026-12-16T00:04:21Z"
+    "updated_at": "2026-12-16T15:20:17Z"
   },
   {
     "name": "hexagonal-sun/ampkt",
@@ -1873,7 +1873,7 @@
     "name": "louislam/uptime-kuma",
     "url": "https://github.com/louislam/uptime-kuma",
     "description": "A fancy self-hosted monitoring tool",
-    "stars": 95609,
+    "stars": 95628,
     "language": "JavaScript",
     "category": "Development / Coding",
     "topics": [
@@ -1890,7 +1890,7 @@
       "webapp",
       "websocket"
     ],
-    "updated_at": "2026-12-16T01:25:33Z"
+    "updated_at": "2026-12-16T14:54:12Z"
   },
   {
     "name": "EliasKotlyar/Xiaomi-Dafang-Hacks",
@@ -1916,7 +1916,7 @@
     "name": "Astrosp/Awesome-OSINT-List",
     "url": "https://github.com/Astrosp/Awesome-OSINT-List",
     "description": "📡 Comprehensive collection of OSINT tools for cybersecurity professionals, researchers, and bug bounty hunters. Topics: information gathering, reverse search, red team, trust & safety, AI.",
-    "stars": 4785,
+    "stars": 4787,
     "language": "Shell",
     "category": "Security / Hacking",
     "topics": [
@@ -1934,7 +1934,7 @@
       "security-tools",
       "threat-intelligence"
     ],
-    "updated_at": "2026-12-15T04:27:45Z"
+    "updated_at": "2026-12-16T09:54:53Z"
   },
   {
     "name": "chrisk44/Hijacker",
@@ -1968,7 +1968,7 @@
       "kotlin-multiplatform",
       "samsung"
     ],
-    "updated_at": "2026-12-15T17:47:08Z"
+    "updated_at": "2026-12-16T13:05:32Z"
   },
   {
     "name": "arter97/android_kernel_oneplus_msm8998",
@@ -2004,7 +2004,7 @@
     "name": "lucasg/Dependencies",
     "url": "https://github.com/lucasg/Dependencies",
     "description": "A rewrite of the old legacy software \"depends.exe\" in C# for Windows devs to troubleshoot dll load dependencies issues.",
-    "stars": 11999,
+    "stars": 11998,
     "language": "C#",
     "category": "System Tools",
     "topics": [
@@ -2013,7 +2013,7 @@
       "windows",
       "wpf"
     ],
-    "updated_at": "2026-12-16T00:45:37Z"
+    "updated_at": "2026-12-16T13:15:38Z"
   },
   {
     "name": "pizi-0/flutter-scrcpygui-companion",
@@ -2029,7 +2029,7 @@
     "name": "Devolutions/UniGetUI",
     "url": "https://github.com/Devolutions/UniGetUI",
     "description": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers",
-    "stars": 27781,
+    "stars": 27795,
     "language": "C#",
     "category": "System Tools",
     "topics": [
@@ -2046,7 +2046,7 @@
       "windows-11",
       "winget"
     ],
-    "updated_at": "2026-12-16T01:17:50Z"
+    "updated_at": "2026-12-16T15:34:14Z"
   },
   {
     "name": "Incipiens/WindowsControlCenter",
@@ -2065,11 +2065,11 @@
     "name": "eltonkola/opencamera",
     "url": "https://github.com/eltonkola/opencamera",
     "description": "ip camera app for android (using onvif sdk)",
-    "stars": 56,
+    "stars": 57,
     "language": "Kotlin",
     "category": "Network / ONVIF / IP Cameras",
     "topics": [],
-    "updated_at": "2026-10-09T19:42:15Z"
+    "updated_at": "2026-12-16T11:27:26Z"
   },
   {
     "name": "mustaffxx/usb-host-shield-mouse",
@@ -2091,7 +2091,7 @@
     "name": "mohammadmahdi-termux/hackCCTV",
     "url": "https://github.com/mohammadmahdi-termux/hackCCTV",
     "description": "Hackcctv",
-    "stars": 387,
+    "stars": 388,
     "language": "Python",
     "category": "Network / ONVIF / IP Cameras",
     "topics": [
@@ -2108,13 +2108,13 @@
       "python",
       "termux"
     ],
-    "updated_at": "2026-12-15T17:02:48Z"
+    "updated_at": "2026-12-16T07:00:07Z"
   },
   {
     "name": "DISTRHO/Cardinal",
     "url": "https://github.com/DISTRHO/Cardinal",
     "description": "Virtual modular synthesizer plugin",
-    "stars": 3309,
+    "stars": 3311,
     "language": "C++",
     "category": "Media / Audio / Video",
     "topics": [
@@ -2125,7 +2125,7 @@
       "vcvrack",
       "vst-plugin"
     ],
-    "updated_at": "2026-12-15T05:31:12Z"
+    "updated_at": "2026-12-16T07:56:37Z"
   },
   {
     "name": "Dreamlinerm/Netflix-Prime-Auto-Skip",
@@ -2160,11 +2160,11 @@
     "name": "permissionlesstech/bitchat-android",
     "url": "https://github.com/permissionlesstech/bitchat-android",
     "description": "decentralized mesh chat",
-    "stars": 8057,
+    "stars": 8058,
     "language": "Kotlin",
     "category": "Termux / Android Linux",
     "topics": [],
-    "updated_at": "2026-12-15T16:28:55Z"
+    "updated_at": "2026-12-16T10:21:29Z"
   },
   {
     "name": "shadps4-emu/shadPS4-launcher",
@@ -2210,7 +2210,7 @@
     "name": "immich-app/immich",
     "url": "https://github.com/immich-app/immich",
     "description": "High performance self-hosted photo and video management solution.",
-    "stars": 121569,
+    "stars": 121606,
     "language": "TypeScript",
     "category": "Media / Audio / Video",
     "topics": [
@@ -2231,7 +2231,7 @@
       "typescript",
       "videos"
     ],
-    "updated_at": "2026-12-16T01:21:24Z"
+    "updated_at": "2026-12-16T16:11:29Z"
   },
   {
     "name": "bkerler/Loaders",
@@ -2274,27 +2274,27 @@
     "name": "laramies/metagoofil",
     "url": "https://github.com/laramies/metagoofil",
     "description": "Metadata harvester",
-    "stars": 1387,
+    "stars": 1388,
     "language": "Python",
     "category": "Development / Coding",
     "topics": [],
-    "updated_at": "2026-12-14T11:50:36Z"
+    "updated_at": "2026-12-16T14:48:48Z"
   },
   {
     "name": "jaakkopasanen/AutoEq",
     "url": "https://github.com/jaakkopasanen/AutoEq",
     "description": "Automatic headphone equalization from frequency responses",
-    "stars": 16594,
+    "stars": 16595,
     "language": "Python",
     "category": "Development / Coding",
     "topics": [],
-    "updated_at": "2026-12-16T00:31:15Z"
+    "updated_at": "2026-12-16T16:05:46Z"
   },
   {
     "name": "dylanaraps/pure-bash-bible",
     "url": "https://github.com/dylanaraps/pure-bash-bible",
     "description": "📖 A collection of pure bash alternatives to external processes.",
-    "stars": 41699,
+    "stars": 41700,
     "language": "Shell",
     "category": "Termux / Android Linux",
     "topics": [
@@ -2311,7 +2311,7 @@
       "shell",
       "shell-scripts"
     ],
-    "updated_at": "2026-12-15T14:56:51Z"
+    "updated_at": "2026-12-16T07:50:34Z"
   },
   {
     "name": "noahbliss/Viper4Linux",
@@ -2327,7 +2327,7 @@
     "name": "Moosync/Moosync-electron",
     "url": "https://github.com/Moosync/Moosync-electron",
     "description": "Music player capable of playing local audio or from Youtube, Spotify and many more",
-    "stars": 1242,
+    "stars": 1241,
     "language": "Vue",
     "category": "Media / Audio / Video",
     "topics": [
@@ -2351,7 +2351,7 @@
       "vue",
       "youtube"
     ],
-    "updated_at": "2026-11-28T23:34:19Z"
+    "updated_at": "2026-12-16T04:50:19Z"
   },
   {
     "name": "nextcloud/nextcloudpi",
@@ -2446,14 +2446,14 @@
     "name": "webosbrew/webos-homebrew-channel",
     "url": "https://github.com/webosbrew/webos-homebrew-channel",
     "description": "Unofficial webOS TV homebrew store and root-related tooling",
-    "stars": 1897,
+    "stars": 1898,
     "language": "JavaScript",
     "category": "Development / Coding",
     "topics": [
       "enyo",
       "webos"
     ],
-    "updated_at": "2026-12-15T22:16:11Z"
+    "updated_at": "2026-12-16T07:59:54Z"
   },
   {
     "name": "maaaaz/smbmap",
@@ -2469,7 +2469,7 @@
     "name": "Hack-with-Github/Awesome-Hacking",
     "url": "https://github.com/Hack-with-Github/Awesome-Hacking",
     "description": "A collection of various awesome lists for hackers, pentesters and security researchers",
-    "stars": 128288,
+    "stars": 128359,
     "language": "Unknown",
     "category": "Security / Hacking",
     "topics": [
@@ -2483,13 +2483,13 @@
       "reverse-engineering",
       "security"
     ],
-    "updated_at": "2026-12-16T01:40:52Z"
+    "updated_at": "2026-12-16T16:21:04Z"
   },
   {
     "name": "yuliskov/SmartTube",
     "url": "https://github.com/yuliskov/SmartTube",
     "description": "Browse media content with your own rules on Android TV",
-    "stars": 37246,
+    "stars": 37271,
     "language": "Java",
     "category": "Termux / Android Linux",
     "topics": [
@@ -2501,13 +2501,13 @@
       "retrofit2",
       "rxjava-android"
     ],
-    "updated_at": "2026-12-16T01:07:42Z"
+    "updated_at": "2026-12-16T16:19:11Z"
   },
   {
     "name": "AlexxIT/SonoffLAN",
     "url": "https://github.com/AlexxIT/SonoffLAN",
     "description": "Control Sonoff Devices with eWeLink (original) firmware over LAN and/or Cloud from Home Assistant",
-    "stars": 3372,
+    "stars": 3373,
     "language": "Python",
     "category": "Development / Coding",
     "topics": [
@@ -2516,7 +2516,7 @@
       "home-assistant",
       "sonoff"
     ],
-    "updated_at": "2026-12-14T17:42:27Z"
+    "updated_at": "2026-12-16T10:43:12Z"
   },
   {
     "name": "stephane-r/HoloPlay",
@@ -2557,7 +2557,7 @@
     "name": "securitytxt/security-txt",
     "url": "https://github.com/securitytxt/security-txt",
     "description": "A proposed standard that allows websites to define security policies.",
-    "stars": 1891,
+    "stars": 1892,
     "language": "HTML",
     "category": "Security / Hacking",
     "topics": [
@@ -2570,13 +2570,13 @@
       "security",
       "standard"
     ],
-    "updated_at": "2026-12-11T14:16:13Z"
+    "updated_at": "2026-12-16T09:03:13Z"
   },
   {
     "name": "firecracker-microvm/firecracker",
     "url": "https://github.com/firecracker-microvm/firecracker",
     "description": "Secure and fast microVMs for serverless computing.",
-    "stars": 38535,
+    "stars": 38556,
     "language": "Rust",
     "category": "Development / Coding",
     "topics": [
@@ -2590,7 +2590,7 @@
       "virtual-machine",
       "virtualization"
     ],
-    "updated_at": "2026-12-16T01:01:56Z"
+    "updated_at": "2026-12-16T14:58:24Z"
   },
   {
     "name": "adde88/openwrt-useful-tools",
@@ -2647,7 +2647,7 @@
     "name": "xbmc/xbmc",
     "url": "https://github.com/xbmc/xbmc",
     "description": "Kodi is an award-winning free and open source home theater/media center software and entertainment hub for digital media. With its beautiful interface and powerful skinning engine, it's available for Android, BSD, Linux, macOS, iOS, tvOS and Windows.",
-    "stars": 21629,
+    "stars": 21632,
     "language": "C++",
     "category": "Termux / Android Linux",
     "topics": [
@@ -2669,7 +2669,7 @@
       "xbmc",
       "xml"
     ],
-    "updated_at": "2026-12-16T01:32:00Z"
+    "updated_at": "2026-12-16T14:34:39Z"
   },
   {
     "name": "brannondorsey/mitm-router",
@@ -2722,7 +2722,7 @@
     "name": "abishekvashok/cmatrix",
     "url": "https://github.com/abishekvashok/cmatrix",
     "description": "Terminal based \"The Matrix\" like implementation",
-    "stars": 5329,
+    "stars": 5330,
     "language": "C",
     "category": "Other Interesting Tools",
     "topics": [
@@ -2730,7 +2730,7 @@
       "matrix",
       "screensaver"
     ],
-    "updated_at": "2026-12-15T20:00:02Z"
+    "updated_at": "2026-12-16T16:24:05Z"
   },
   {
     "name": "jkush321/dSploitScripts",
@@ -2865,11 +2865,11 @@
     "name": "cSploit/android",
     "url": "https://github.com/cSploit/android",
     "description": "cSploit - The most complete and advanced IT security professional toolkit on Android.",
-    "stars": 3711,
+    "stars": 3712,
     "language": "Java",
     "category": "Security / Hacking",
     "topics": [],
-    "updated_at": "2026-12-15T08:20:27Z"
+    "updated_at": "2026-12-16T02:06:33Z"
   },
   {
     "name": "razzeee/script.trakt",
